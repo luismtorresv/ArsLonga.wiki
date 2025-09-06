@@ -1,5 +1,7 @@
 ## General
 
+- Code and comments stricly written in English
+- Strings must go in `resources/lang`
 
 ## Specific
 
