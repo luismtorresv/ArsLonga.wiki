@@ -1,8 +1,17 @@
 <h1 align="center">Ars Longa wiki</h1>
 
-Online art store using the Laravel PHP framework. Project for the course
-“Software Architecture” (SI3001) taught by professor Daniel Correa at EAFIT
-University during the 2025-2 semester.
+<div align="center">
+    <img src="media/ArsLonga-logo.png" width="150px" alt="Ars Longa's logo.">
+</div>
+
+Online art store using the [Laravel PHP framework][laravel].
+Project for the course “Software Architecture” (SI3001) taught by
+professor [Daniel Correa][daniel] at [EAFIT University][eafit]
+during the 2025-2 semester.
+
+[laravel]: https://laravel.com/ "Laravel - The PHP Framework For Web Artisans"
+[daniel]: https://www.amazon.com/stores/author/B09FZY7HHX "Daniel Correa's author page at Amazon."
+[eafit]: https://www.eafit.edu.co/ "EAFIT's website."
 
 ## Project Members
 
