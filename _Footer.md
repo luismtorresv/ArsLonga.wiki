@@ -1,1 +1,1 @@
-_Ars longa, vita brevis_ 🎨
+_𝔄𝔯𝔰 𝔩𝔬𝔫𝔤𝔞, 𝔳𝔦𝔱𝔞 𝔣𝔢𝔩𝔦𝔵_
