@@ -118,7 +118,6 @@ class User {
 	- orders : Order[]
 	- bids : Bid[]
 	- auctions : Auction[]
-	- wishlist : Artwork[]
 	__
 	+ CRUD()
 	+ getters()
