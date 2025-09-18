@@ -43,7 +43,7 @@ class Order {
 	- purchaseDate : DateTime
 	..
 	- items : Item[]
-	- customer : Customer
+	- user : User
 	__
 	+ cancelOrder()
 	+ isActive()
@@ -73,8 +73,8 @@ class Auction {
 	- initialPrice : Money
 	- finalDate : DateTime
 	..
-	- winningBidder : Customer|NULL
-	- artwork : Artwork		
+	- winningBidder : User|NULL
+	- artwork : Artwork
 	- bids : Bid[]
 	__
 	+ CRUD()
@@ -82,7 +82,7 @@ class Auction {
 	+ setters()
 }
 
-Auction "0..*" -- "0..1" Customer
+Auction "0..*" -- "0..1" User
 Auction "1" -- "1" Artwork
 
 class Bid {
@@ -91,14 +91,14 @@ class Bid {
 	- timestamp : DateTime
 	..
 	- auction : Auction
-	- bidder : Customer
+	- bidder : User
 	__
 	+ CRUD()
 	+ getters()
 	+ setters()
 }
 
-Bid "0..*" -- "1" Customer
+Bid "0..*" -- "1" User
 Bid "0..*" -- "1" Auction
 
 
@@ -109,7 +109,7 @@ Bid "0..*" -- "1" Auction
 
 
 
-class Customer {
+class User {
 	- id : int
 	- name : String
 	- address : String
@@ -125,8 +125,8 @@ class Customer {
 	+ setters()
 }
 
-Order "0..*" -- "1" Customer
-'WishList "0..*" -- "1" Customer
+Order "0..*" -- "1" User
+'WishList "0..*" -- "1" User
 'WishList "1" -- "0..*" Artwork
 
 
