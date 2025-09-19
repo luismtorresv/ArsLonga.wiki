@@ -11,7 +11,7 @@ left to right direction
 ' Don't use cute icons for private, public, etc.
 skinparam classAttributeIconSize 0
 
-header Week 3 - 2025-2
+header 2025-2
 
 class Artwork {
 	- id : int
