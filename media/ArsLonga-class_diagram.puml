@@ -22,7 +22,7 @@ class Artwork {
 	- details : String
 	- image : Image
 	..
-	- item : Item
+	- item : Item|NULL
 	__
 	+ {static} search() : Artwork[]
 	+ CRUD()
