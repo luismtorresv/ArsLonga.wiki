@@ -26,3 +26,7 @@ For more options (parallel mode, multithreading, etc.) see
 An example GitHub Action that automatically fixes pushed code is provided in
 [§ Continuous Integration](https://laravel.com/docs/12.x/pint#continuous-integration).
 If we have time, _and find it useful_, we could add this workflow to our repo.
+
+To avoid upsetting the CI pipeline overlords, consider installing a
+[git pre-commit hook](https://github.com/muffycompo/laravel-pint-pre-commit-hook)
+to run it automatically for you.
