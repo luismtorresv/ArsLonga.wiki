@@ -6,6 +6,23 @@ The enclosed image is a black-and-white adaptation of Pieter Bruegel's
 [_The (Great) Tower of Babel_](https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel))
 (c. 1563, oil on wood panel.)
 
+# Definitive Verbal Model
+
+## Project Overview
+
+Ars Longa aims to provide an e-commerce platform for the sale and bidding of art pieces from around the world. Users may join and participate in direct purchases or become the highest bidder in select auctions. 
+
+## Project Scope
+
+The platform will be a marketplace where registered users can browse and select which pieces to purchase. They can add them to a shopping cart and, later on, buy them as an order. The platform will also have an auction section where users can participate by placing bids on an artwork. Once the price exceeds a certain limit, the user with the highest bid will win the artwork.
+
+## Involved Actors
+
+- Users: Registered clients who can buy and create artwork, as well as participate in any of the available auctions. 
+
+- Internal Team: Comprised of developers and artists, charged with ensuring the functionality of the platform as well as doing regular maintenance. The internal team is also charged with creating the auctions.
+
+## Benefits of the proposal
 
 # Class Diagram
 
