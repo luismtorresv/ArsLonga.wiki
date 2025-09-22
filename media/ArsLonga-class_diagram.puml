@@ -55,8 +55,7 @@ class Order {
 
 class Item {
 	- id : int
-	- wasReturned : bool
-	- subtotal : Money
+	- price : Money
 	..
 	- artwork : Artwork
 	- order : Order
