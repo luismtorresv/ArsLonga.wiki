@@ -22,6 +22,7 @@ during the 2025-2 semester.
 ## Deliverables
 
 1. [[Deliverable 1]]
+   - [[Extra functionalities]]
 
 ## Guidelines
 
