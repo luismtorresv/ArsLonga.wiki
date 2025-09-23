@@ -23,6 +23,7 @@ during the 2025-2 semester.
 
 1. [[Deliverable 1]]
    - [[Extra functionalities]]
+   - [[Screenshots]]
 
 ## Guidelines
 
