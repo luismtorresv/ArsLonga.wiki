@@ -46,3 +46,7 @@ limit, the user with the highest bid will win the artwork.
 
 If you're interested, here's the [PlantUML source file](media/ArsLonga-class_diagram.puml)
 used to generate this diagram.
+
+# Architecture Diagram
+
+![Architecture diagram](media/ArsLonga-MVC_diagram.png "Created with draw.io.")
