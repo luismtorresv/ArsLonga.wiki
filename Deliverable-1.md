@@ -33,6 +33,10 @@ limit, the user with the highest bid will win the artwork.
 
 ### Benefits of the proposal
 
+- Ars Longa aims to facilitate the sale of priceless pieces of art such as paintings, sculptures, prints, and more, as well as offer the opportunity to participate in auctions of the most sought-after pieces. 
+
+- Thanks to our auctions, people can clearly tell what the most sought-after pieces are, and can buy and sell accordingly.
+
 # Class Diagram
 
 ![Class diagram](media/ArsLonga-class_diagram.png "Generated using PlantUML.")
