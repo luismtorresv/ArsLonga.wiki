@@ -1,7 +1,7 @@
 ## General
 
 - Code and comments strictly written in English
-- Strings must go in `resources/lang`
+- Locale-dependent strings must go in `resources/lang`
 
 ## Specific
 
