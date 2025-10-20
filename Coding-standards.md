@@ -26,15 +26,41 @@
   application can be further translated into other languages.
 - Extend from `layouts/app.blade.php` instead of writing your own header and
   footer.
+- Use the model's getters and setters for primitive attributes.
+- Don't use the Blade `@php` directive to embed PHP code into the views.
+  Delegate that responsibility to controllers or utils.
+- Don't use inline CSS (i.e. don't use the `style` attribute). Create custom CSS
+  files on their own right instead.
+- Don't use inline JavaScript. Just as the rule above, create a JS file instead.
 
 ### Models
 
-- Don't create a `setId` method (even though professor Daniel himself [did
-  it](https://github.com/PracticalBooks/Practical-Laravel/blob/f818e3c2e89aec252883c28342dff9d5d86f1ea2/Chapter28/onlineStore/app/Models/User.php#L67-L70),
-  but oh well.)
+- Don't create a `setId` method.
 - Define getters and setters for primitive attributes that do not entail any
-  reasonably foreseeable security concern (_"well, actually, this is too
-  ambiguous 🤓☝️_" NO IT ISN'T).
+  reasonably foreseeable security concern.
+- Define the model's attributes using a block comment right after the
+  definition. For example:
+
+  ```php
+  class Order extends Model
+  {
+    /**
+     * ORDER ATTRIBUTES
+     *
+     * $this->attributes['id'] - int - contains the order's primary key (id)
+     * $this->attributes['total'] - int - contains the order's total price
+     * $this->attributes['created_at'] - timestamp - contains the order creation date
+     * $this->attributes['updated_at'] - timestamp - contains the order update date
+     *
+     * $this->user - User - contains the associated User
+     * $this->item - Item - contains the associated Item
+     */
+  }
+  ```
+- Handle model relations using the functions provided by Laravel's Eloquent
+  object-relational mapper.
+- Always add timestamp attributes to the models for future traceability.
+- Define the `$fillable` class attribute for mass-assignable attributes.
 
 ### Routes
 
@@ -44,6 +70,8 @@
   group](https://laravel.com/docs/12.x/routing#route-group-controllers). It's
   not necessary to use either route prefixes or route name prefixes. We can
   tolerate that kind of duplication.
+- Name routes using the plural form. For example, `/products` instead of
+  `/product`.
 
 ### Authorship
 
