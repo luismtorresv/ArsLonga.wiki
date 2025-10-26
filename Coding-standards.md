@@ -1,7 +1,7 @@
 ## General
 
-- Code and comments strictly written in English
-- Locale-dependent strings must go in `resources/lang`
+- Code and comments strictly written in English.
+- Locale-dependent strings must go in the `lang` directory.
 
 ## Specific
 
