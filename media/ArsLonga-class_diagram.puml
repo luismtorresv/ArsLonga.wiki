@@ -69,8 +69,7 @@ Order "1" -- "1..*" Item
 
 class Auction {
 	- id : int
-	- initialPrice : Money
-	- priceLimit: Money
+	- startDate: DateTime
 	- finalDate : DateTime
 	..
 	- winningBidder : User|NULL
