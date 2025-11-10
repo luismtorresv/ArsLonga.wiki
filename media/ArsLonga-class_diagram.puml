@@ -22,6 +22,7 @@ class Artwork {
 	- details : String
 	- image : Image
 	..
+	- auction: Auction|NULL
 	- item : Item|NULL
 	__
 	+ {static} search() : Artwork[]
@@ -82,7 +83,7 @@ class Auction {
 }
 
 Auction "0..*" -- "0..1" User
-Auction "1" -- "1" Artwork
+Auction "0..1" -- "1" Artwork
 
 class Bid {
 	- id : int
