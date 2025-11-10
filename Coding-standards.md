@@ -10,8 +10,6 @@
 - Use an associative array named `viewData` to pass data to the view.
 - Using named routes to redirect instead of the route's relative path.
 - Add type annotations to parameters and return type of controller methods.
-  As professor Daniel says:
-   > ‘Siempre que usted pueda tipar, tipe como un berraco.’
 - Put imports at the top of the file. Never use absolute import.
 - Controller methods that take in form data to modify a model should call a
   static method of the model that validates the form data instead of doing it
