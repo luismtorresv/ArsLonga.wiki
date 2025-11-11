@@ -125,8 +125,6 @@ class User {
 }
 
 Order "0..*" -- "1" User
-'WishList "0..*" -- "1" User
-'WishList "1" -- "0..*" Artwork
 
 
 
