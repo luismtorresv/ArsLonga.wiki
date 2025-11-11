@@ -1,0 +1,135 @@
+@startuml
+scale 3
+
+!theme plain
+
+title Ars Longa - Class Diagram
+
+' The line below is commented out.
+left to right direction
+
+' Don't use cute icons for private, public, etc.
+skinparam classAttributeIconSize 0
+
+header 2025-2
+
+class Artwork {
+	- id : int
+	- title : String
+	- author : String
+	- keyword : String
+	- category : String
+	- details : String
+	- image : Image
+	..
+	- item : Item|NULL
+	__
+	+ {static} search() : Artwork[]
+	+ CRUD()
+	+ getters()
+	+ setters()
+}
+
+Artwork "1" -- "0..1" Item
+
+
+
+
+
+
+
+class Order {
+	- id : int
+	- purchaseDate : DateTime
+	..
+	- items : Item[]
+	- user : User
+	__
+	+ cancelOrder()
+	+ isActive()
+	+ checkout()
+	+ CRUD()
+	+ getters()
+	+ setters()
+}
+
+class Item {
+	- id : int
+	- price : Money
+	..
+	- artwork : Artwork
+	- order : Order
+	__
+	+ CRUD()
+	+ getters()
+	+ setters()
+}
+
+Order "1" -- "1..*" Item
+
+class Auction {
+	- id : int
+	- initialPrice : Money
+	- priceLimit: Money
+	- finalDate : DateTime
+	..
+	- winningBidder : User|NULL
+	- artwork : Artwork
+	- bids : Bid[]
+	__
+	+ CRUD()
+	+ getters()
+	+ setters()
+}
+
+Auction "0..*" -- "0..1" User
+Auction "1" -- "1" Artwork
+
+class Bid {
+	- id : int
+	- priceOffering : Money
+	- timestamp : DateTime
+	..
+	- auction : Auction
+	- bidder : User
+	__
+	+ CRUD()
+	+ getters()
+	+ setters()
+}
+
+Bid "0..*" -- "1" User
+Bid "0..*" -- "1" Auction
+
+
+
+
+
+
+
+
+
+class User {
+	- id : int
+	- name : String
+	- address : String
+	- balance : Money
+	..
+	- orders : Order[]
+	- bids : Bid[]
+	- auctions : Auction[]
+	__
+	+ CRUD()
+	+ getters()
+	+ setters()
+}
+
+Order "0..*" -- "1" User
+'WishList "0..*" -- "1" User
+'WishList "1" -- "0..*" Artwork
+
+
+
+
+center footer Software Architecture - EAFIT University
+@enduml
