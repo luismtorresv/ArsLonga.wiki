@@ -21,6 +21,8 @@ class Artwork {
 	- category : String
 	- details : String
 	- image : Image
+	- price : Money
+	- timestamps : DateTime
 	..
 	- auction: Auction|NULL
 	- item : Item|NULL
@@ -41,7 +43,8 @@ Artwork "1" -- "0..1" Item
 
 class Order {
 	- id : int
-	- purchaseDate : DateTime
+	- total : Money
+	- timestamps : DateTime
 	..
 	- items : Item[]
 	- user : User
@@ -88,7 +91,7 @@ Auction "0..1" -- "1" Artwork
 class Bid {
 	- id : int
 	- priceOffering : Money
-	- timestamp : DateTime
+	- timestamps : DateTime
 	..
 	- auction : Auction
 	- bidder : User
@@ -112,8 +115,12 @@ Bid "0..*" -- "1" Auction
 class User {
 	- id : int
 	- name : String
+	- email : String
+	- password : Password
 	- address : String
 	- balance : Money
+	- role : String
+	- timestamps: DateTime
 	..
 	- orders : Order[]
 	- bids : Bid[]
