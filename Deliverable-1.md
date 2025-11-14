@@ -50,3 +50,7 @@ used to generate this diagram.
 # Architecture Diagram
 
 ![Architecture diagram](media/ArsLonga-MVC_diagram-deliverable_1.png "Created with draw.io.")
+
+If you're interested, here's the
+[draw.io source file](media/ArsLonga-MVC_diagram-deliverable_1.drawio)
+used to generated this diagram.
