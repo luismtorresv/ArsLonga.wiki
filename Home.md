@@ -15,9 +15,9 @@ during the 2025-2 semester.
 
 ## Project Members
 
-1. Jerónimo Acosta Acevedo
-2. Wendy Daniela Benítez Gómez
-3. Luis Miguel Torres Villegas
+1. Jerónimo Acosta
+2. Wendy Benítez
+3. Luis Torres
 
 ## Deliverables
 
